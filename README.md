@@ -443,6 +443,10 @@ JaCoCo coverage is generated during `verify`. Read the HTML report at `target/si
 
 Before deleting code, follow [Safe Code Cleanup](docs/code-cleanup.md): distinguish internal code from public API, search source/tests/docs/examples, inspect coverage, run Javadocs, and document user-visible removals in `CHANGELOG.md`. Before release, run the normal build, Javadocs, coverage generation, compile-scope dependency check, and any relevant optional quality/security profiles.
 
+## Support the project
+
+If you find this project useful, you can support its development on [Buy Me a Coffee](https://buymeacoffee.com/arthurhoch).
+
 ## License
 
 Apache License 2.0. Copyright 2026 Arthur Hoch. See [LICENSE](LICENSE).
